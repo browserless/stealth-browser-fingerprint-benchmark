@@ -1,0 +1,388 @@
+{
+  "stealth-off": {
+    "sessions": 8,
+    "countries": [
+      "DE",
+      "JP",
+      "UK",
+      "US"
+    ],
+    "counts": {
+      "Pass": 3,
+      "Warn": 3,
+      "Fail": 6,
+      "Critical": 1
+    },
+    "tests": {
+      "Header Realism": {
+        "status": "Fail",
+        "sessions": {
+          "Fail": 8
+        },
+        "reasons": [
+          "User-Agent contains HeadlessChrome"
+        ]
+      },
+      "Client Hints Coherence": {
+        "status": "Pass",
+        "sessions": {
+          "Pass": 8
+        },
+        "reasons": []
+      },
+      "Platform Consistency": {
+        "status": "Pass",
+        "sessions": {
+          "Pass": 8
+        },
+        "reasons": []
+      },
+      "Device-Type Coherence": {
+        "status": "Warn",
+        "sessions": {
+          "Warn": 8
+        },
+        "reasons": [
+          "desktop with touch points 0 / pointer none"
+        ]
+      },
+      "Hardware Realism": {
+        "status": "Fail",
+        "sessions": {
+          "Fail": 8
+        },
+        "reasons": [
+          "software GPU renderer"
+        ]
+      },
+      "Timezone vs IP Geolocation": {
+        "status": "Fail",
+        "sessions": {
+          "Fail": 8
+        },
+        "reasons": [
+          "timezone UTC for exit country US",
+          "timezone UTC for exit country UK",
+          "timezone UTC for exit country DE"
+        ]
+      },
+      "Language/Locale vs IP Region": {
+        "status": "Warn",
+        "sessions": {
+          "Pass": 2,
+          "Warn": 6
+        },
+        "reasons": [
+          "language en-US for exit country UK",
+          "language en-US for exit country DE",
+          "language en-US for exit country JP"
+        ]
+      },
+      "Resolution & Pixel Density": {
+        "status": "Pass",
+        "sessions": {
+          "Pass": 8
+        },
+        "reasons": []
+      },
+      "Viewport & Geometry": {
+        "status": "Fail",
+        "sessions": {
+          "Fail": 8
+        },
+        "reasons": [
+          "inner (800, 600) with available (1920, 1080)"
+        ]
+      },
+      "Fonts & Plugins": {
+        "status": "Fail",
+        "sessions": {
+          "Fail": 8
+        },
+        "reasons": [
+          "Windows fonts ['Calibri', 'Univers CE 55 Medium'] on Linux"
+        ]
+      },
+      "Peripherals Presence": {
+        "status": "Warn",
+        "sessions": {
+          "Warn": 8
+        },
+        "reasons": [
+          "0 microphones, speakers and webcams"
+        ]
+      },
+      "Graphics Fingerprints (Canvas & WebGL)": {
+        "status": "Fail",
+        "sessions": {
+          "Fail": 8
+        },
+        "reasons": [
+          "software WebGL renderer"
+        ]
+      },
+      "Automation Signals": {
+        "status": "Critical",
+        "sessions": {
+          "Critical": 8
+        },
+        "reasons": [
+          "CDP automation, CDP automation (in web worker), Webdriver, Webdriver (in iframe)"
+        ]
+      }
+    },
+    "not_scored": [
+      "Fingerprint Entropy Across Sessions",
+      "TLS/JA3 Realism"
+    ]
+  },
+  "stealth": {
+    "sessions": 9,
+    "countries": [
+      "DE",
+      "JP",
+      "RU",
+      "UK",
+      "US"
+    ],
+    "counts": {
+      "Pass": 9,
+      "Warn": 3,
+      "Fail": 1,
+      "Critical": 0
+    },
+    "tests": {
+      "Header Realism": {
+        "status": "Pass",
+        "sessions": {
+          "Pass": 9
+        },
+        "reasons": []
+      },
+      "Client Hints Coherence": {
+        "status": "Pass",
+        "sessions": {
+          "Pass": 9
+        },
+        "reasons": []
+      },
+      "Platform Consistency": {
+        "status": "Pass",
+        "sessions": {
+          "Pass": 9
+        },
+        "reasons": []
+      },
+      "Device-Type Coherence": {
+        "status": "Pass",
+        "sessions": {
+          "Pass": 9
+        },
+        "reasons": []
+      },
+      "Hardware Realism": {
+        "status": "Pass",
+        "sessions": {
+          "Pass": 9
+        },
+        "reasons": []
+      },
+      "Timezone vs IP Geolocation": {
+        "status": "Pass",
+        "sessions": {
+          "Pass": 8,
+          "Fail": 1
+        },
+        "reasons": [
+          "timezone Asia/Yekaterinburg for exit country DE"
+        ]
+      },
+      "Language/Locale vs IP Region": {
+        "status": "Warn",
+        "sessions": {
+          "Pass": 2,
+          "Warn": 7
+        },
+        "reasons": [
+          "language en-US for exit country DE",
+          "language en-US for exit country UK",
+          "language en-US for exit country JP"
+        ]
+      },
+      "Resolution & Pixel Density": {
+        "status": "Pass",
+        "sessions": {
+          "Pass": 9
+        },
+        "reasons": []
+      },
+      "Viewport & Geometry": {
+        "status": "Pass",
+        "sessions": {
+          "Pass": 9
+        },
+        "reasons": []
+      },
+      "Fonts & Plugins": {
+        "status": "Fail",
+        "sessions": {
+          "Fail": 9
+        },
+        "reasons": [
+          "Windows fonts ['Calibri', 'Univers CE 55 Medium'] on Linux"
+        ]
+      },
+      "Peripherals Presence": {
+        "status": "Warn",
+        "sessions": {
+          "Warn": 9
+        },
+        "reasons": [
+          "0 microphones, speakers and webcams"
+        ]
+      },
+      "Graphics Fingerprints (Canvas & WebGL)": {
+        "status": "Warn",
+        "sessions": {
+          "Warn": 6,
+          "Pass": 3
+        },
+        "reasons": [
+          "page detected a modified canvas"
+        ]
+      },
+      "Automation Signals": {
+        "status": "Pass",
+        "sessions": {
+          "Pass": 9
+        },
+        "reasons": []
+      }
+    },
+    "not_scored": [
+      "Fingerprint Entropy Across Sessions",
+      "TLS/JA3 Realism"
+    ]
+  },
+  "stealth-recommended": {
+    "sessions": 8,
+    "countries": [
+      "DE",
+      "JP",
+      "UK",
+      "US"
+    ],
+    "counts": {
+      "Pass": 10,
+      "Warn": 3,
+      "Fail": 0,
+      "Critical": 0
+    },
+    "tests": {
+      "Header Realism": {
+        "status": "Pass",
+        "sessions": {
+          "Pass": 8
+        },
+        "reasons": []
+      },
+      "Client Hints Coherence": {
+        "status": "Pass",
+        "sessions": {
+          "Pass": 8
+        },
+        "reasons": []
+      },
+      "Platform Consistency": {
+        "status": "Pass",
+        "sessions": {
+          "Pass": 8
+        },
+        "reasons": []
+      },
+      "Device-Type Coherence": {
+        "status": "Pass",
+        "sessions": {
+          "Pass": 8
+        },
+        "reasons": []
+      },
+      "Hardware Realism": {
+        "status": "Pass",
+        "sessions": {
+          "Pass": 8
+        },
+        "reasons": []
+      },
+      "Timezone vs IP Geolocation": {
+        "status": "Pass",
+        "sessions": {
+          "Pass": 8
+        },
+        "reasons": []
+      },
+      "Language/Locale vs IP Region": {
+        "status": "Pass",
+        "sessions": {
+          "Pass": 8
+        },
+        "reasons": []
+      },
+      "Resolution & Pixel Density": {
+        "status": "Pass",
+        "sessions": {
+          "Pass": 8
+        },
+        "reasons": []
+      },
+      "Viewport & Geometry": {
+        "status": "Warn",
+        "sessions": {
+          "Warn": 8
+        },
+        "reasons": [
+          "no taskbar or menu bar: available area equals screen (1920, 1080)",
+          "no taskbar or menu bar: available area equals screen (2560, 1440)",
+          "no taskbar or menu bar: available area equals screen (3840, 2160)"
+        ]
+      },
+      "Fonts & Plugins": {
+        "status": "Pass",
+        "sessions": {
+          "Pass": 8
+        },
+        "reasons": []
+      },
+      "Peripherals Presence": {
+        "status": "Warn",
+        "sessions": {
+          "Warn": 8
+        },
+        "reasons": [
+          "0 microphones, speakers and webcams"
+        ]
+      },
+      "Graphics Fingerprints (Canvas & WebGL)": {
+        "status": "Warn",
+        "sessions": {
+          "Warn": 7,
+          "Pass": 1
+        },
+        "reasons": [
+          "page detected a modified canvas"
+        ]
+      },
+      "Automation Signals": {
+        "status": "Pass",
+        "sessions": {
+          "Pass": 8
+        },
+        "reasons": []
+      }
+    },
+    "not_scored": [
+      "Fingerprint Entropy Across Sessions",
+      "TLS/JA3 Realism"
+    ]
+  }
+}
