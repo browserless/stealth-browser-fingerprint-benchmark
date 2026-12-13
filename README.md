@@ -72,6 +72,14 @@ Grading notes: each test's status for a setup is the most common status across i
 worse status. Fingerprint Entropy and TLS/JA3 Realism were N/A for every provider in the ScrapeOps table and are not
 graded here.
 
+## Related benchmarks
+
+Part of the Browserless benchmarks:
+
+- [browser-benchmark](https://github.com/browserless/browser-benchmark): the code and runs behind [cloudbrowserbenchmark.com](https://cloudbrowserbenchmark.com)
+- [benchmarks](https://github.com/browserless/benchmarks): provider performance benchmarks referenced in our blog posts
+- [stealth-bench-v2](https://github.com/browserless/stealth-bench-v2): Browser Use's Stealth Bench V2, rerun against Browserless
+
 ## License
 
 MIT, see [LICENSE](LICENSE). It covers the code and the sessions collected here. ScrapeOps's benchmark and published
